@@ -1,0 +1,8 @@
+{
+  "name": "GLOWIX",
+  "description": "Neon physics platformer — jump, flip, light every block, and chain-react through 60 levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
